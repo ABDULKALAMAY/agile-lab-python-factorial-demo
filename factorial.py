@@ -1,5 +1,5 @@
 import math
-num = int(input("Enter a number: "))
+num = 5
 
 if num < 0:
     print("Factorial is not defined for negative numbers.")
